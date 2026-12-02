@@ -24,7 +24,7 @@ jobs:
 
     steps:
       - name: Maven Build with SonarCloud
-        uses: wcm-io-devops/github-action-maven-build-sonar@feature/sonar-secretless-auth
+        uses: wcm-io-devops/github-action-maven-build-sonar@v2
         with:
           os: ${{ matrix.os }}
           java-version: ${{ matrix.java }}
