@@ -120,36 +120,6 @@
 
     </profile>
 
-    <profile>
-      <!-- Proxy repository to download NodeJS binaries, e.g. for nodejs-maven-plugin.
-           Not active by default. Projects that need it enable it in .mvn/maven.config with: -Dwcmio.nodejs-proxy=true -->
-      <id>nodejs-proxy</id>
-      <activation>
-        <property>
-          <name>wcmio.nodejs-proxy</name>
-          <value>true</value>
-        </property>
-      </activation>
-
-      <repositories>
-
-        <repository>
-          <id>maven-nodejs-proxy</id>
-          <url>https://maven-nodejs-proxy.pvtool.org</url>
-          <layout>default</layout>
-          <releases>
-            <enabled>true</enabled>
-            <updatePolicy>daily</updatePolicy>
-          </releases>
-          <snapshots>
-            <enabled>false</enabled>
-          </snapshots>
-        </repository>
-
-      </repositories>
-
-    </profile>
-
   </profiles>
 
   <activeProfiles>
