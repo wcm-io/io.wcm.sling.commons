@@ -30,7 +30,7 @@ jobs:
 
     steps:
       - name: Maven Build with SonarCloud
-        uses: wcm-io-devops/github-action-maven-build-sonar@feature/central-maven-settings
+        uses: wcm-io-devops/github-action-maven-build-sonar@main
         with:
           os: ${{ matrix.os }}
           java-version: ${{ matrix.java }}
